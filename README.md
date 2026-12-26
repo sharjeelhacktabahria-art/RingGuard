@@ -322,4 +322,6 @@ Include your Android version and device model when reporting compatibility or ha
 
 ## License
 
-Add your project license here before distributing or publishing the source code.
+This project is licensed under the MIT License.
+
+See [LICENSE](LICENSE) for the full terms.
